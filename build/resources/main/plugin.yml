@@ -1,0 +1,18 @@
+name: ExtraOrdinaryChallenges
+version: '1.0-SNAPSHOT'
+main: quantico.extraOrdinaryChallenges.ExtraOrdinaryChallenges
+api-version: '1.21'
+load: STARTUP
+commands:
+  start:
+    description: Startet alle markierten Challenges
+    usage: /start
+  stop:
+    description: Stoppt alle Challenges und entfernt Markierungen
+    usage: /stop
+  pause:
+    description: Pausiert oder setzt die Challenge fort
+    usage: /pause
+  challenges:
+    description: Öffnet das GUI zur Auswahl der Challenges
+    usage: /challenges
